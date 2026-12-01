@@ -31,6 +31,23 @@ main {
     border-bottom: 18px solid #8b5a3c;
     margin-bottom: 48px; 
 }
+/*Each book: a front-facing cover */
+.book { 
+    width: 140px;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 16px;
+    box-sizing: border-box;
+    background-color: #9b5fa8;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 3px 8px 8px 3px;
+    transition: transform 0.2s;
+}
 
 /* When the mouse is over a book, it lifts off the shelf */
 .book:hover {
