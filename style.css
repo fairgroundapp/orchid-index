@@ -53,3 +53,9 @@ main {
 .book:hover {
     transform: translateY(-10px);
 }
+
+.builds{
+    background-color: #7ca2ca;
+    border-left-color: #9a5584;
+}
+
