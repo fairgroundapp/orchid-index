@@ -1,0 +1,38 @@
+/* The whole page: warm library wall, classic book font */ 
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    background-color: #f6efe6;
+    color: #3b2a2a
+}
+
+/* Title area, centered */
+header {
+    text-align: center;
+    padding: 40px 20px;
+
+}
+
+/* Keep the bookcase from stretching too wide */ 
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px 60px;
+}
+
+/* Each shelf: books in a row, sitting on a wooden plank */ 
+.shelf {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 24px;
+    padding: 24px 20px 0; 
+    border-bottom: 18px solid #8b5a3c;
+    margin-bottom: 48px; 
+}
+
+/* When the mouse is over a book, it lifts off the shelf */
+.book:hover {
+    transform: translateY(-10px);
+}
