@@ -9,7 +9,7 @@ body {
 /* Title area, centered */
 header {
     text-align: center;
-    padding: 40px 20px;
+    padding: 40px 20px 190px;
 
 }
 
@@ -486,3 +486,116 @@ main {
     background: linear-gradient(90deg, #8a6220, #f0d080, #8a6220);
 }
 
+/* ------ Things standing on top of the bookcase ---- */
+.on-top {
+    position: absolute;
+    bottom: 100%;
+}
+
+.on-top-left {
+    left: 120px;
+}
+
+/* ---- Pink orchid in a majolica urn ----- */ 
+
+/* Pink petals with a deep pink centre */ 
+.orchid-pink .flower {
+    background-color: #e48fb4;
+}
+
+.orchid-pink .flower::before {
+    background-color: #f2b6cf;
+}
+
+.orchid-pink .flower::after {
+    background-color: #8a1d4f;
+}
+
+/* A taller orchid for a taller planter */ 
+.orchid-tall {
+    height: 128px;
+}
+
+.orchid-tall .bloom {
+    bottom: 72px;
+}
+
+/* The majolica urn planter */ 
+.majolica{
+    position: absolute;
+    bottom: 0;
+    left: 9px;
+    width: 82px;
+    height: 80px;
+}
+
+.majolica div {
+    position: absolute;
+}
+
+/* Gold base */
+.maj-base {
+bottom: 0;
+left: 21px;
+width: 40px;
+height: 8px;
+border-radius: 2px;
+background-color: #c99a3e;
+}
+
+/* Green glazed pedestal */ 
+ .maj-stand {
+    bottom: 8px;
+    left: 30px;
+    width: 22px;
+    height: 18px;
+    background-color: #1f4a3a; 
+    clip-path: polygon(28% 0, 72% 0, 100% 100%, 0 100%);
+ }
+
+ /* Deep green glazed bowl */
+ .maj-bowl {
+    bottom: 26px;
+    left: 6px;
+    width: 70px;
+    height: 44px;
+    overflow: hidden;
+    border-radius: 12% 12% 50% 50% / 12% 12% 80% 80%;
+    background: radial-gradient(circle at 35% 30%, #4f8a6a, #1f4a3a 60%, #0f2a20 );
+ }
+
+ /* Two thin gold bands */ 
+.maj-band {
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: #c99a3e;
+}
+
+.maj-band-top {
+    top: 8px;
+}
+
+.maj-band-bottom {
+    top: 30px;
+}
+
+/* Raised leaf pattern between the bands */ 
+.maj-leaves {
+    top: 12px;
+    left: 0;
+    width: 100%;
+    height: 17px;
+    background-image: radial-gradient(ellipse 5px 8px, #7fb08a 0 70%, transparent 75%);
+    background-size: 14px 17px;
+}
+
+/* Gold rim */ 
+.maj-lip {
+    bottom: 68px;
+    left: 2px;
+    width: 78px;
+    height: 9px;
+    border-radius: 4px;
+    background: linear-gradient(90deg, #8a6220, #f0d080, #8a6220);
+}
