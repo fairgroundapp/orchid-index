@@ -288,7 +288,7 @@ main {
 /* Scalloped edge on top of the rim */
 .jard-scallop {
     bottom: 58px;
-    left: 58px;
+    left: 2px;
     width: 80px;
     height: 6px;
     background-image: radial-gradient(circle at 50% 100%, #f1e9da 0 5px, transparent 5.5px);
