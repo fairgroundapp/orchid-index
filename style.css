@@ -200,3 +200,58 @@ main {
 .inquire {
     background-color: #1f4a4a;
 }
+
+/* ===== ORCHIDS ===== */ 
+
+/* The whole orchid: planter + plant */
+.orchid {
+    position: relative;
+    width: 100px;
+    height: 168px;
+}
+
+/* ----- The jardiniere ( Victorian planter ) ----- */
+.jardiniere {
+    position: absolute;
+    bottom: 0;
+    left: 8px;
+    width: 84px;
+    height: 64px;
+}
+
+.jardiniere div {
+    position: absolute;
+}
+
+/* Gold base at the bottom */
+.jard-base {
+    bottom: 0;
+    left: 22px;
+    width: 40px;
+    height: 8px;
+    border-radius: 3px;
+    background: linear-gradient(90deg, #8a6220, #e2bf68, #8a6220);
+
+}
+
+/* Narrow porcelain stand */ 
+.jard-stand {
+    bottom: 8px;
+    left: 32px;
+    width: 20px;
+    height: 13px;
+    background-color: #ece3d2;
+    clip-path: polygon(25% 0, 75% 0, 100% 100%, 0 100%);
+}
+
+/* Rounded porcelain bowl */ 
+.jard-bowl {
+    bottom: 20px;
+    left: 4px;
+    width: 76px;
+    height: 34px;
+    overflow: hidden;
+    border-radius: 0 0 50% 50% / 0 0 100% 100%;
+    background: radial-gradient(circle at 35% 20%, #ffffff, #f1e9da 50%, #c9bca2);
+    box-shadow: inset -5px -5px 10px rgba(90,70,40,0.3)
+}
