@@ -395,3 +395,94 @@ main {
     left: 75px;
     transform: scale(0.8);
 }
+
+/* ------ White orchid in a brass urn ----- */
+
+/* White petals with a pink centre */
+.orchid-white .flower {
+    background-color: #f4eef6;
+}
+
+.orchid-white .flower::before {
+    background-color: #fbf7fc;
+}
+
+.orchid-white .flower::after {
+    background-color: #c2358f;
+}
+
+/* The brass urn planter */
+.brass-urn {
+    position: absolute;
+    bottom: 0;
+    left: 5px;
+    width: 90px;
+    height: 62px;
+}
+
+.brass-urn div {
+    position: absolute;
+}
+
+/* Square base */
+.brass-base {
+    bottom: 0;
+    left: 27px;
+    width: 36px;
+    height: 7px;
+    background-color: #7a561c;
+}
+
+/* Pedestal */
+.brass-stand {
+    bottom: 7px;
+    left: 35px;
+    width: 20px;
+    height: 14px;
+    background: linear-gradient(90deg, #8a6220, #e2bf68, #8a6220);
+    clip-path: polygon(30% 0, 70% 0, 100% 100%, 0 100%);
+}
+
+/* Curled handles on each side */ 
+.brass-handle {
+    bottom: 28px;
+    width: 16px;
+    height: 24px;
+    box-sizing: border-box;
+    border: 3px solid #b8862e;
+}
+
+.brass-handle-left {
+    left: 0;
+    border-right: none;
+    border-radius: 12px 0 0 12px;
+}
+
+.brass-handle-right {
+    right: 0;
+    border-left: none;
+    border-radius: 0 12px 12px 0;
+}
+
+/* Fluted brass bowl */
+.brass-bowl {
+    bottom: 21px;
+    left: 12px;
+    width: 66px;
+    height: 34px;
+    border-radius: 0 0 50% 50% / 0 0 100% 100%;
+    background:
+    repeating-linear-gradient(90deg, rgba(60,35,5,0.22) 0 2px, transparent 2px 8px),
+    radial-gradient(circle at 35% 25%, #f6dd94, #c08sf35 55%, #6e4a12);
+}
+
+/* Polished rim */
+.brass-lip {
+    bottom: 53px;
+    left: 8px;
+    width: 74px;
+    height: 8px;
+    border-radius: 4px;
+    background: linear-gradient(90deg, #8a6220, #f0d080, #8a6220);
+}
+
