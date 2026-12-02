@@ -473,7 +473,7 @@ main {
     border-radius: 0 0 50% 50% / 0 0 100% 100%;
     background:
     repeating-linear-gradient(90deg, rgba(60,35,5,0.22) 0 2px, transparent 2px 8px),
-    radial-gradient(circle at 35% 25%, #f6dd94, #c08sf35 55%, #6e4a12);
+    radial-gradient(circle at 35% 25%, #f6dd94, #c08f35 55%, #6e4a12);
 }
 
 /* Polished rim */
