@@ -294,3 +294,49 @@ main {
     background-image: radial-gradient(circle at 50% 100%, #f1e9da 0 5px, transparent 5.5px);
     background-size: 10px 6px;
 }
+
+/* ------ The plant ------ */ 
+.bloom {
+    position: absolute;
+    bottom: 58px;
+    left: 0;
+    width: 100px;
+    height: 110px;
+}
+
+.bloom div {
+    position: absolute;
+}
+
+/* Curved stem */
+.stem {
+    bottom: 6px;
+    left: 45px;
+    width: 38px;
+    height: 92px;
+    box-sizing: border-box;
+    border: 3px solid transparent;
+    border-left-color: #5b7a35;
+    border-top-color: #5b7a35;
+    border-top-left-radius: 40px;
+}
+
+/* Two broad leaves */
+.leaf {
+    bottom: 0;
+    width: 46px;
+    height: 14px;
+    border-radius: 50%;
+}
+
+.leaf-left {
+    left: 11px;
+    background-color: #2e5e2b;
+    transform: rotate(18adeg);
+}
+
+.leaf-right {
+    left: 43px;
+    background-color: #3f7a3a;
+    transform: rotate(-18deg);
+}
