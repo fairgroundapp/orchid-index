@@ -340,3 +340,58 @@ main {
     background-color: #3f7a3a;
     transform: rotate(-18deg);
 }
+
+/* Each flower: side petals */ 
+.flower {
+    width: 26px;
+    height: 15px;
+    border-radius: 50%;
+    background-color: #b75bbd;
+}
+
+/* Top and bottom petals */
+.flower::before {
+    content: "";
+    position: absolute;
+    top: -6px;
+    left: 6px;
+    width: 14px;
+    height: 27px;
+    border-radius: 50%;
+    background-color: #cf82d2;
+}
+
+/* Dark centre with a gold ring */
+.flower::after {
+    content:"";
+    position: absolute;
+    top: 4px;
+    left: 9px;
+    width: 8px; 
+    height: 8px;
+    border-radius: 50%;
+    background-color: #6e1a63;
+    box-shadow: inset 0 0 0 2px #f2d36b;
+}
+
+/* Where each flower sits along the stem */
+.f1 {
+    top: 6px;
+    left: 37px;
+}
+
+.f2 {
+    top: 16px;
+    left: 61px;
+}
+
+.f3 {
+    top: 36px;
+    left: 71px;
+}
+
+.f4 {
+    top: 58px;
+    left: 75px;
+    transform: scale(0.8);
+}
