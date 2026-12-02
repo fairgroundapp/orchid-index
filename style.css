@@ -175,3 +175,28 @@ main {
     background-color: #5a331c;
     border-radius: 160px 160px 0 0;
 }
+
+/* Leather colours for each book */
+.builds {
+    background-color: #1f3d2b;
+}
+
+.homes {
+    background-color: #6d1f2a;
+}
+
+.building {
+    background-color: #1e2d4a;
+}
+
+.live {
+    background-color: #8a5a2b;
+}
+
+.faq {
+    background-color: #4a2c4f;
+}
+
+.inquire {
+    background-color: #1f4a4a;
+}
