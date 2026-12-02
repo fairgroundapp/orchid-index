@@ -599,3 +599,133 @@ background-color: #c99a3e;
     border-radius: 4px;
     background: linear-gradient(90deg, #8a6220, #f0d080, #8a6220);
 }
+
+/* ===== Vintage mantel clock ==== */
+.on-top-right {
+    right: 120px;
+}
+
+.clock {
+    position: relative;
+    width: 96px;
+    height: 104px;
+}
+
+.clock div {
+    position: absolute;
+}
+
+/* Little brass knob on top */ 
+.clock-finial {
+    top: 0;
+    left: 43px;
+    width: 10px;
+    height: 12px;
+    border-radius: 50% 50% 2px 2px;
+    background-color: #c99a3e;
+}
+
+/* Wooden case with a rounded top */
+.clock-case {
+    bottom: 10px;
+    left: 4px;
+    width: 88px;
+    height: 88px;
+    border-radius: 44px 44px 4px 4px;
+    background: linear-gradient(90deg, #4a2814, #7a4a2b 40%, #4a2814);
+    box-shadow: 2px 4px 8px rgba(0,0,0,0.5);
+}
+
+/* Brass ring around the face */
+.clock-bezel {
+    bottom: 30px;
+    left: 20px;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, #f6dd94, #b8862e 60%, #6b4a12);
+}
+
+/* Cream face with hour marks */
+.clock-face {
+    inset: 5px;
+    border-radius: 50%;
+    background:
+    radial-gradient(circle, #f3e6c0 0 62%, transparent 63%),
+    repeating-conic-gradient(#3b2a2a 0 4deg, #f3e6c0 4deg 30deg);
+}
+
+/* Clock hands */
+.clock-hand {
+    left: 50%;
+    bottom: 50%;
+    width: 2px;
+    margin-left: -1px;
+    background-color:#2a1a10;
+    transform-origin: bottom center;
+}
+
+.clock-hour {
+    height: 13px;
+    transform: rotate(-60deg);
+}
+
+.clock-minute {
+    height: 19px;
+    transform: rotate(60deg);
+}
+
+/* Pin in the centre */
+.clock-pin {
+    top: 50%;
+    left: 50%;
+    width: 5px;
+    height: 5px;
+    margin: -2.5px;
+    border-radius: 50%;
+    background-color: #2a1a10;
+}
+
+/* Wooden base and brass feet */
+.clock-base {
+    bottom: 4px;
+    left: 0;
+    width: 96px;
+    height: 10px;
+    border-radius: 3px;
+    background-color: #5a331c;
+}
+
+.clock-foot {
+    bottom: 0;
+    width: 10px;
+    height: 6px;
+    border-radius: 50%;
+    background-color: #c99a3e;
+}
+
+.clock-foot-left {
+    left: 8px;
+}
+
+.clock-foot-right {
+    right: 8px;
+}
+
+/* A second hand that really ticks */
+.clock-second {
+    height: 20px;
+    width: 1px;
+    margin-left: -0.5px;
+    background-color: #8a1d1d;
+    animation: tick 60s steps(60) infinite;
+}
+
+@keyframes tick {
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}
