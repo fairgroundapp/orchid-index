@@ -2,7 +2,7 @@
 
 /* Colours used across the page: change them here */ 
 :root {
-    --wall-color: #1f3d2b;
+    --wall-color: #4a1a22;
     --gold: #c9a24d;
     --cream: #f3e6c0;
     --wood: #5a331c;
@@ -103,7 +103,7 @@ main{
     flex-wrap: wrap;
     justify-content: center;
     gap: 50px 60px;
-    max-width: 1000px;
+    max-width: 1100px;
     margin: 0 auto;
     padding: 0 20px 70px;
 }
@@ -122,6 +122,81 @@ main{
     font-size: 14px;
     color: var(--gold);
     background-color: var(--gold);
+}
+
+/* ===== Framed paintings ==== */ 
+
+/* One whole painting: hanger, frame and nameplate stacked */
+.artwork {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Brass nail with two cords running down to the frame. */ 
+.hanger {
+    position: relative;
+    width: 290px;
+    height: 42px;
+}
+
+.nail {
+    position: absolute;
+    top: 0;
+    left: 139px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 35%, #f6dd94, #8a6220);
+}
+
+.cord {
+    position: absolute;
+    top: 6px;
+    left: 144px;
+    width: 2px;
+    height: 117px;
+    background-color: var(--gold);
+    transform-origin: top;
+}
+
+.cord-left {
+    transform: rotate (70deg);
+}
+
+.cord-right {
+    transform: rotate(-70deg);
+}
+
+/* Gilded frame */ 
+.frame {
+    padding: 16px;
+    border-radius: 3px;
+    background:
+    repeating-linear-gradient(45deg, rgba(110,74,18,0.25) 0 2px, transparent 2px 6px), 
+    linear-gradient(135deg, #f6dd94, #b8862e 35%, #e2bf68 55%, #8a6220);
+    box-shadow:
+    inset 0 0 0 2px #6b4a12,
+    inset 0 0 0 6px #f0d080,
+    inset 0 0 0 8px #8a6220,
+    0 12px 22px rgba(0,0,0,0.55);
+    transition: transform 0.2s;
+}
+
+/* Slightly crooked frames, like a real wall */
+.tilt-left {
+    transform: rotate(-1.5deg);
+}
+
+.tilt-right {
+    transform: rotate(1.2deg);
+}
+
+/* Hovering straightens the frame and brings it closer */
+.artwork:hover .frame {
+    transform: scale(1.04);
 }
 
 
