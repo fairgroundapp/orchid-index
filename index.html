@@ -12,8 +12,22 @@
 <body>
     <div class="crown-moulding"></div>
     <header>
-        <h1>The Orchid Index</h1>
-        <p>Welcome To My Library. Pick a book to explore.</p>
+      <div class="title-frame">
+        <span class="orn orn-top"></span>
+        <span class="orn orn-bottom"></span>
+        <span class="orn orn-left"></span>
+        <span class="orn orn-right"></span>
+        <span class="orn orn-corner orn-tl"></span>
+        <span class="orn orn-corner orn-tr"></span>
+        <span class="orn orn-corner orn-br"></span>
+        <span class="orn orn-corner orn-bl"></span>
+        <div class="title beads">
+            <div class="title-parchment">
+                <h1>The Orchid Index</h1>
+                <p>Welcome To My Library. Pick a book to explore.</p>
+            </div>
+        </div>
+      </div>
     </header>
 
     <main>
@@ -26,6 +40,26 @@
             <div></div>
             <div></div>
         </div>
+        <button class="sconce sconce-left on" aria-label="Turn lamp on or off">
+            <span class="sconce-glow"></span>
+            <span class="sconce-pool"></span>
+            <span class="sconce-plate"></span>
+            <span class="sconce-arm"></span>
+            <span class="sconce-socket"></span>
+            <span class="sconce-bulb"></span>
+            <span class="sconce-shade"></span>
+            <span class="sconce-hem"></span>
+        </button>
+        <button class="sconce sconce-right on" aria-label="Turn lamp on or off">
+            <span class="sconce-glow"></span>
+            <span class="sconce-pool"></span>
+            <span class="sconce-plate"></span>
+            <span class="sconce-arm"></span>
+            <span class="sconce-socket"></span>
+            <span class="sconce-bulb"></span>
+            <span class="sconce-shade"></span>
+            <span class="sconce-hem"></span>
+        </button>
         <div class="bookcase">
             <div class="drape drape-left">
                 <span></span><span></span><span></span><span></span>
@@ -179,6 +213,13 @@
         </div>
     </main>
     <div class="floor"></div>
+<script>
+    document.querySelectorAll(".sconce") .forEach(function (sconce){
+        sconce.addEventListener("click", function (){
+            sconce.classList.toggle("on");
+        });
+    });
+</script>
 </body>
 
 </html>

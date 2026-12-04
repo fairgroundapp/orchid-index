@@ -1047,3 +1047,295 @@ main {
     border-top: 6px solid #5c4329;
     background: repeating-linear-gradient(0deg, #7d5e3c 0 14px, #5c4329 14px 15px, #6f5234 15px 29px, #5c4329 29px 30px);
 }
+
+/* ===================================== */
+/* ======= Green Glass Sconces ========= */
+/* ===================================== */
+
+/* The clickable lamp (a button with no button look) */
+.sconce {
+    position: absolute;
+    top: 10px;
+    width: 140px;
+    height: 200px;
+    padding: 0;
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+/* Place one on each side of the window */
+.sconce-left {
+    left: calc(50% - 680px);
+}
+
+/* Flip the right one so it faces the other way */
+.sconce-right {
+    left: calc(50% + 540px);
+    transform: scaleX(-1);
+}
+
+/* Every lamp part is positioned inside the button */
+.sconce span {
+    position: absolute;
+    display: block;
+}
+
+/* Warm glow on the wall (hidden until on) */
+.sconce-glow {
+    left: -60px;
+    top: 20px;
+    width: 300px;
+    height: 320px;
+    border-radius: 50%;
+    background: radial-gradient(ellipse at 50% 40%, rgba(255,214,130,0.65), rgba(255,214,130,0) 65%);
+    opacity: 0;
+    transition: opacity 0.4s;
+}
+
+/* Round brass wall plate */
+.sconce-plate {
+    left: 0;
+    top: 10px;
+    width: 62px;
+    height: 62px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, #f3dc9a, #c49a45 45%, #8a6220);
+    box-shadow: 
+    inset 0 0 0 3px #a87f35,
+    3px 5px 8px rgba(0,0,0,0.35);
+}
+
+/* Two little screws on the plate */ 
+.sconce-plate::before,
+.sconce-plate::after {
+    content: "";
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 35%, #f6e3a8, #7a5418);
+}
+
+.sconce-plate::before {
+    left: 12px;
+    top: 40px;
+}
+
+.sconce-plate::after {
+    right: 12px;
+    top: 14px;
+}
+
+/* Brass arm */
+.sconce-arm {
+    left: 30px;
+    top: 30px;
+    width: 70px;
+    height: 10px;
+    border-radius: 5px;
+    background: linear-gradient(#f3dc9a, #b8862e 60%, #7a5418);
+}
+
+/* Ribbed bulb socket */
+.sconce-socket {
+    left: 82px;
+    top: 36px;
+    width: 22px;
+    height: 40px;
+    border-radius: 4px 4px 2px 2px;
+    background: repeating-linear-gradient(0deg, rgba(0,0,0,0.18) 0 2px, transparent 2px 5px),
+    linear-gradient(90deg, #7a5418, #f3dc9a 45%, #b88623);
+}
+
+/* Light bulb */
+
+.sconce-bulb {
+    left: 79px;
+    top: 78px;
+    width: 28px;
+    height: 32px;
+    border-radius: 50%;
+    background: #e8dfc6;
+    transition: background 0.4s, box-shadow 0.4s;
+}
+
+/* Green glass bell shade */
+.sconce-shade {
+    left: 48px;
+    top: 66px;
+    width: 90px;
+    height: 84px;
+    clip-path: polygon(36% 0, 64% 0, 74% 12%, 79% 40%, 86% 72%, 100% 100%, 0 100%, 14% 72%, 21% 40%, 26% 12%);
+    background:
+    repeating-linear-gradient(90deg ,rgba(255,255,255,0.16) 0 2px, transparent 2px 15px),
+    linear-gradient(90deg, #44561a, #74892e 35%, #93a84a 50%, #687e28 75%, #44561a);
+    opacity: 0.85;
+    transition: filter 0.4s;
+}
+
+/* Scalloped bottom edge of the shade */ 
+.sconce-hem {
+    left: 48px;
+    top: 146px;
+    width: 90px;
+    height: 10px;
+    background: radial-gradient(circle at 50% 0, #74892e 0 7px, transparent 8px) 0 0 / 15px 10px;
+}
+
+/* Pool of light under the shade (hidden until on) */
+.sconce-pool {
+    left: 30px;
+    top: 150px;
+    width: 130px;
+    height: 60px;
+    border-radius: 50%;
+    background: radial-gradient(ellipse, rgba(255, 220, 140, 0.55), transparent 70%);
+    opacity: 0;
+    transition: opacity 0.4s;
+}
+
+/* ======= Lamp switched ON ======= */
+.sconce.on .sconce-glow,
+.sconce.on .sconce-pool {
+    opacity: 1;
+}
+.sconce.on .sconce-bulb {
+    background: #fff6cf;
+    box-shadow: 0 0 24px 10px rgba(255,236,160, 0.95);
+}
+.sconce.on .sconce-shade {
+    filter: brightness(1.3);
+}
+
+/* ====================================== */
+/* ==== Gold frame around the title ===== */
+/* ====================================== #/
+
+/* Outer gilded frame */
+.title-frame {
+    position: relative;
+    display: inline-block;
+    padding: 16px;
+    margin-bottom: 40px;
+    border-radius: 6px;
+    background: linear-gradient(135deg,#c29a48,#6e5626 30%, #a8843a 50%, #5c4720 75%, #9c7a34);
+    box-shadow:
+    inset 0 0 0 2px #5a4318
+    inset 0 0 0 4px #e6c87a,
+    0 8px 18px rgba(0,0,0,0.35);
+}
+
+/* Row of gold beads just inside the frame */
+.title-beads {
+    padding: 7px;
+    background:
+    radial-gradient(circle, #f3d98b 0 2px, #6b4a12 2.5px, transparent 3px) top left/ 8px 8px repeat-x,
+    radial-gradient(circle, #f3d98b 0 2px, #6b4a12 2.5px, transparent 3px) bottom left/ 8px 8px repeat-x,
+    radial-gradient(circle, #f3d98b 0 2px, #6b4a12 2.5px, transparent 3px) top left/ 8px 8px repeat-y,
+    radial-gradient(circle, #f3d98b 0 2px, #6b4a12 2.5px, transparent 3px) top right/ 8px 8px repeat-y,
+    #5e4719;
+    box-shadow: inset 0 0 0 1px #3d2c0e;
+}
+
+/* Aged parchment inside */
+.title-parchment {
+    padding: 18px 56px;
+    border-radius: 4px;
+    background: 
+    radial-gradient(ellipse at 15% 20%, rgba(190,130,90,0.25), transparent 45%),
+    radial-gradient(ellipse at 85% 80%, rgba(190,130,90,0.3), transparent 50%),
+    radial-gradient(ellipse at  60% 40%, rgba(255,245,220,0.5), transparent 60%),
+    #e3cfae;
+    box-shadow: 
+    inset 0 0 0 2px #f6ecd8,
+    inset 0 0 18px rgba(120, 70, 30,0.35);
+}
+
+.title-parchment h1 {
+    margin:0;
+}
+
+.title-parchment p {
+    margin: 8px 0 0;
+    font-style: italic;
+}
+
+/* All carved ornaments sit on the frame's edge */
+.orn {
+    position: absolute;
+}
+
+/* Shell crest, top and bottom */
+.orn-top,
+.orn-bottom {
+    left: 50%;
+    width: 56px;
+    height: 28px;
+    margin-left: -28px;
+    border-radius: 56px 56px 0 0;
+    background: repeating-conic-gradient(from -90deg at 50% 100%, #e6c87a 0 9deg, #8a6220 9deg 18deg);
+    box-shadow: 0 -2px 0 #5a4318;
+}
+.orn-top {
+    top: -22px;
+}
+.orn-bottom {
+    bottom: -22px;
+    transform: rotate(180deg);
+}
+
+/* Scroll curls in each corner */ 
+.orn-corner {
+    width: 30px;
+    height: 30px;
+    border: 6px solid #c9a24d;
+    border-radius: 50%;
+    border-right-color: transparent;
+    border-bottom-color: transparent;
+    box-shadow: inset 2px 2px 0 #f0d080;
+}
+.orn-corner::after {
+    content: "";
+    position: absolute;
+    left: 4px;
+    top: 4px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 35%, #f6dd94, #8a6220);
+}
+.orn-tl {
+    top: -14px;
+    right: -14px;
+    transform: rotate(90deg);
+}
+.orn-br {
+    bottom: -14px;
+    right: -14px;
+    transform: rotate(180deg);
+}
+.orn-bl {
+    bottom: -14px;
+    left: -14px;
+    transform: rotate(270deg);
+}
+
+/* Gold leaf ornaments on the sides */
+.orn-left, 
+.orn-right {
+    top: 50%;
+    width: 16px;
+    height: 40px;
+    margin-top: -20px;
+    border-radius: 50%;
+    background: radial-gradient(ellipse at 40% 35%, #f3d98b, #b8862e 55%, #6b4a12);
+    box-shadow: 0 0 0 2px #5a4318;
+}
+
+.orn-left {
+    left: -10px;
+}
+.orn-right {
+    right: -10px;
+}
