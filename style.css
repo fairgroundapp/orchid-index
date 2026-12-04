@@ -1305,10 +1305,15 @@ main {
     border-radius: 50%;
     background: radial-gradient(circle at 35% 35%, #f6dd94, #8a6220);
 }
-.orn-tl {
+.orn-tr {
     top: -14px;
     right: -14px;
     transform: rotate(90deg);
+}
+.orn-tl {
+    top: -14px;
+    left: -14px;
+    transform: rotate(-10deg);
 }
 .orn-br {
     bottom: -14px;
