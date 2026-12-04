@@ -931,3 +931,119 @@ background-color: #c99a3e;
 .drape span:nth-child(3n) {
     background-color: #5a8f45;
 }
+
+/* ======================================== */
+/* ======== The Room (window, walls, floor) */
+/* ======================================== */
+
+/* Striped wallpaper */
+body {
+    background-image: repeating-linear-gradient(90deg, #efe6d8 0 44px, #e8ddcb 44px 88px);
+}
+
+/* Stop the page from scrolling sideways */
+html,
+body {
+    overflow-x: hidden;
+}
+
+/* Crown moulding where the wall meets the ceiling */
+.crown-moulding {
+    height: 34px;
+    background: linear-gradient(#fbf6ec 0 25%, #d6c8b1 25% 38%, #f4ecdd 38% 62%, #bea683 62% 70%, #efe6d8 70%);
+    box-shadow: 0 8px 12px rgba(0,0,0,0.15);
+}
+
+/* The room's contents are placed relative to main */
+main {
+    position: relative;
+    padding-bottom: 0;
+}
+
+/* Arched window behind the bookcase */
+.window {
+    position: absolute;
+    top: -180px;
+    bottom: 230px;
+    left: 50%;
+    width: 1040px;
+    margin-left: -520px;
+    box-sizing: border-box;
+    border: 18px solid #5a331c;
+    border-radius: 520px 0 0 / 150px 150px 0 0;
+    overflow: hidden;
+    box-shadow:
+    0 0 0 6px #7a4a2b,
+    0 10px 30px rgba(0,0,0,0.25);
+    background:
+    radial-gradient(ellipse 200px 260px at 2% 30%, #2c5530 0 98%, transparent 100%),
+    radial-gradient(ellipse 200px 260px at 98% 28%, #2c5530 0 98%, transparent 100%),
+    radial-gradient(ellipse 130px 110px at 18% 24%, #3d6e3f 0 98%, transparent 100%),
+    radial-gradient(ellipse 130px 110px at 82% 22%, #3d6e3f 0 98%, transparent 100%),
+    radial-gradient(ellipse 110px 80px at 33% 28%, #57884f 0 98%, transparent 100%),
+    radial-gradient(ellipse 120px 85px at 67% 27%, #57884f 0 98%, transparent 100%),
+    radial-gradient(ellipse 130px 70px at 50% 31%, #6f9a62 0 98%, transparent 100%),
+    linear-gradient(#a9cde0, #dcecef 22%, #7fa56e 32%, #5f8650);
+}
+
+/* Wooden window bars */ 
+.window::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+    linear-gradient(90deg, transparent calc(50% - 6px), #5a331c calc(50% - 6px) calc(50% + 6px), transparent calc(50% + 6px)),
+    repeating-linear-gradient(90deg, transparent 0 150px, #6b3f24 150px 158px),
+    repeating-linear-gradient(0deg, transparent 0 180px, #6b3f24 180px 188px);
+}
+
+/* Panelling along the bottom of the wall */
+.room-panels {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 100vw;
+    height: 230px;
+    margin-left: -50vw;
+    display: flex;
+    gap: 22px;
+    padding: 26px 22px 34px;
+    box-sizing: border-box;
+    border-top: 16px solid #e3d8c4;
+    background-color: #d6c8b1;
+    box-shadow: 
+    inset 0 3px 0 #bea683,
+    0 -6px 12px rgba(0,0,0,0.15);
+}
+
+/* Each raised panel */
+.room-panels div {
+    flex: 1;
+    border: 2px solid #c4b393;
+    box-shadow:
+    inset 0 0 0 6px #d6c8b1,
+    inset 0 0 0 7px #bea683,
+    1px 1px 0 #ece4d6;
+}
+
+/* Dark baseboard along the floor */
+.room-panels::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    height: 18px;
+    background-color: #7d5e3c;
+}
+
+/* Keep the bookcase feet in front of the panelling */
+.feet {
+    position: relative;
+}
+
+/* Wood floor */
+.floor {
+    height: 110px;
+    border-top: 6px solid #5c4329;
+    background: repeating-linear-gradient(0deg, #7d5e3c 0 14px, #5c4329 14px 15px, #6f5234 15px 29px, #5c4329 29px 30px);
+}
