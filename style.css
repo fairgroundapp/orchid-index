@@ -970,7 +970,7 @@ main {
     margin-left: -520px;
     box-sizing: border-box;
     border: 18px solid #5a331c;
-    border-radius: 520px 0 0 / 150px 150px 0 0;
+    border-radius: 520px 520px 0 0 / 150px 150px 0 0;
     overflow: hidden;
     box-shadow:
     0 0 0 6px #7a4a2b,
