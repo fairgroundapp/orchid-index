@@ -316,4 +316,46 @@ main{
     color: #3b2a14;
 }
 
+/* ======== Homes For Sale ======== */
 
+/* Ribbon tag pinned to the top corner of a frame */
+.tag {
+    position: absolute;
+    top: -12px;
+    right: -14px;
+    padding: 6px 12px;
+    border-radius: 2px;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #f3ead6;
+    box-shadow: 0 3p 6px rgba(0,0,0,0.45);
+    transform: rotate(8deg);
+}
+
+/* Tag colours */
+.tag-sale {
+    background-color: #2f5d3a;
+}
+
+.tag-pending {
+    background-color: #a0661c;
+}
+
+.tag-sold {
+    background: #8b1e2b;
+}
+
+/* Asking price on the nameplate */
+.plaque .price {
+    margin: 4px 0 0;
+    font-size: 19px;
+    font-weight: bold;
+    color: #3b2a14;
+}
+
+/* Wall colour for the Homes For Sale room only */
+.homes-room {
+    --wall-color: #7a8450;
+}
