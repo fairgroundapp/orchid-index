@@ -3,8 +3,7 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-
-        scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Live Apps | The Orchid Index</title>
     <link rel="stylesheet" href="gallery.css">
     <link rel="stylesheet" href="apothecary.css">
@@ -26,6 +25,16 @@
         The Finished Remedies. Pick A Bottle Off The Shelf.<br>
         <small>Filled Bottles Are Live · Empty Bottles Are Still Brewing</small>
        </p>
+       
+       <section class="app-card">
+        <div class="app-shot">Screenshot<br>coming soon</div>
+        <div>
+            <span class="app-number" id="card-number">No.1 · Live</span>
+            <h2 id="card-name">Fairground</h2>
+            <p id="card-text">A short description</p>
+            <a class="app-button" id="card-link" href="#">View in the App Store</a>
+        </div>
+       </section>
        
        <div class="vials">
         <div class="rack">
@@ -113,7 +122,7 @@
 
        <section class="cabinet">
         <div class="shelf">
-            <button class="bottle" style="--light: rgba(63,143,79,0.55); --dark: rgba(31,61,43,0.85); --level: 70%;">
+            <button class="bottle chosen" data-name="Fairground" data-number="No.1 · Live" data-text="Short Description" data-link="#" style="--light: rgba(63,143,79,0.55); --dark: rgba(31,61,43,0.85); --level: 70%;">
                 <span class="cap"></span>
                 <span class="neck"></span>
                 <span class="jar">
@@ -121,7 +130,7 @@
                     <span class="label">Fairground<small>No.1 · Live</small></span>
                 </span>
             </button>
-            <button class="bottle" style="--light: rgba(170,50,60,0.55); --dark: rgba(109,31,42,0.85); --level: 60%;">
+            <button class="bottle" data-name="The Handi App" data-number="No.2 · In Progress" data-text="Short Description" data-link="#" style="--light: rgba(170,50,60,0.55); --dark: rgba(109,31,42,0.85); --level: 60%;">
             <span class="cap"></span>
                 <span class="neck"></span>
                 <span class="jar">
@@ -129,7 +138,7 @@
                     <span class="label">The Handi App<small>No.2 · In Progress</small></span>
                 </span>     
             </button>
-            <button class="bottle" style="--level: 0;">
+            <button class="bottle" data-name="Coming Soon" data-number="No.3 · Coming Soon" data-text="Short Description" data-link="#" style="--level: 0;">
             <span class="cap"></span>
                 <span class="neck"></span>
                 <span class="jar">
@@ -137,7 +146,7 @@
                      <span class="label">Coming Soon<small>No.3 · Coming Soon</small></span>
                 </span>     
             </button>
-            <button class="bottle" style="--level: 0%;">
+            <button class="bottle" data-name="Coming Soon" data-number="No.3 · Coming Soon" data-text="Short Description" data-link="#" style="--level: 0%;">
             <span class="cap"></span>
                 <span class="neck"></span>
                 <span class="jar">
@@ -184,6 +193,27 @@
                     vial.classList.toggle("react");
                 });
         });
+        const bottles =
+        document.querySelectorAll(".bottle");
+        bottles.forEach(function (bottle)
+    {
+        bottle.addEventListener("click", 
+            function () {
+                document.getElementById("card-name").textContent =
+                bottle.dataset.name;
+                    document.getElementById("card-number").textContent =
+                    bottle.dataset.number;
+                        document.getElementById("card-text").textContent =
+                        bottle.dataset.text;
+                            document.getElementById("card-link").href = bottle.dataset.link;
+
+                            bottles.forEach(function (other) {
+                                other.classList.remove("chosen");
+                            });
+
+                            bottle.classList.add("chosen");
+            });
+    });
     </script>
 </body>
 
