@@ -1,0 +1,506 @@
+/* ============ Live Apps: The Apothecary Room =========== */
+/* Dark room, lit from the middle */
+body {
+    background: radial-gradient(ellipse 80% 60% at 50% 30%, #3e2716, #24160d 70%);
+}
+
+/* Dark wood crown moulding */ 
+.picture-rail {
+    background: linear-gradient(#5a331c 0 30%, #3a2216 30%  60%, #7a4a2b 60%);
+}
+
+.intro {
+    color: #e3cfae;
+}
+
+.intro small {
+    font-size: 14px;
+}
+
+/* ======= The Cabinet ====== */
+.cabinet {
+    position: relative;
+    max-width: 980px;
+    margin: 0px auto 60px;
+    padding: 24px 26px 0;
+    background: linear-gradient(90deg, #3a2216, #5a331c 6%, #4a2a17 50%, #5a331c 94%, #3a2216);
+    box-shadow: 
+    inset 0 0 0 4px #2a170e,
+    0 16px 30px rgba(0,0,0,0.6);
+}
+
+/* Carved top edge of the cabinet */
+.cabinet::before {
+    content: "";
+    position: absolute;
+    left: -14px;
+    right: -14px;
+    top: -26px;
+    height: 26px;
+    background:
+    repeating-linear-gradient(90deg, #7a4a2b 0 6px, #3a2216 6px 10px) 0 6px / 100% 8px no-repeat,
+    linear-gradient(#6b3f24, #402615);
+}
+
+/* Shelf the bottles stand on */
+.shelf {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-around;
+    height: 180px;
+    padding: 0 20px;
+    border-bottom: 12px solid #6b3f24;
+    background:
+    repeating-linear-gradient(90deg, transparent 0 160px, rgba(0,0,0,0.25) 160px 164px),
+    linear-gradient(#2a170e, #3a2216);
+    box-shadow: 
+    inset 0 14px 20px rgba(0,0,0,0.55);
+}
+
+/* ====== App Bottles ======= */
+.bottle {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0;
+    border: none;
+    background: none;
+    font-family: Georgia, serif;
+    cursor: pointer;
+    transition: transform 0.2;
+}
+
+/* Lift a bottle when the mouse is over it */
+.bottle:hover {
+    transform: translateY(-8px);
+}
+
+/* Brass cap */
+.cap {
+    width: 44px;
+    height: 16px;
+    border-radius: 3px;
+    background: linear-gradient(90deg, #8a6220, #f3dc9a 45%, #b8862e);
+}
+
+/* Glass neck */
+.neck {
+    width: 34px;
+    height: 12px;
+    background-color: rgba(220, 235, 230, 0.25);
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.4);
+}
+
+/* Glass jar */
+.jar {
+    position: relative;
+    width: 92px;
+    height: 118px;
+    border-radius: 14px 14px 8px 8px;
+    overflow: hidden;
+    background: linear-gradient(90deg, rgba(255,255,255,0.28), rgba(255,255,255,0.06) 30%, rgba(255,255,255,0.04) 70%, rgba(255,255,255,0.22));
+    box-shadow: inset 0 0 0 1.5px rgba(255,255,255,0.45);
+}
+
+/* Coloured liquid: each bottle sets its own colour and level */
+.fill {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: var(--level);
+    background: linear-gradient(var(--light), var(--dark));
+}
+
+/* Parchment label */
+.label {
+    position: absolute;
+    left: 10px;
+    right: 10px;
+    top: 34px;
+    padding: 6px 2px;
+    text-align: center;
+    font-size: 8px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #3b2a14;
+    background: linear-gradient(#efe3c6, #d9c49a);
+    box-shadow: 
+    0 0 0 1px #6b4a12,
+    0 0 0 3px #efe3c6,
+    0 0 0 4px #6b4a12;
+}
+
+.label small {
+    display: block;
+    margin-top: 2px;
+    font-size: 8px;
+    font-weight: normal;
+}
+
+/* ====== Drawers ======= */
+.drawers {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 8px;
+    padding: 16px 0 20px;
+}
+
+.drawer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 52px;
+    background: linear-gradient(#6b3f24, #4a2a17);
+    box-shadow: 
+    inset 0 0 0 2px #2a170e, 
+    inset 0 0 0 4px #7a4a2b;
+}
+
+/* Silver label pull */
+.pull {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 92px;
+    height: 20px;
+    border-radius: 10px 10px 4px 4px;
+    white-space: nowrap;
+    font-size: 8px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #3b3328;
+    background: linear-gradient(#e9e4d6, #9c978a);
+    box-shadow: 0 2px 3px rgba(0,0,0,0.5);
+}
+
+/* ======== Dark wood panelling for this room ====== */
+.wainscot { 
+    --almond: #5a331c;
+    --mojave: #3a2216;
+    border-top-color: #7a4a2b;
+}
+
+.panel {
+    border-color: #3a2216;
+    box-shadow:
+    inset 0 0 0 5px var(--almond),
+    inset 0 0 0 6px var(--mojave),
+    1px 1px 0 #7a4a2b;
+}
+
+/* Dark edge where the floor meets the wall */
+.site-footer {
+    border-top-color: #2a170e;
+}
+
+/* ============================================ */
+/* ============ Chemistry Vials =============== */
+/* ============================================ */
+
+/* The row of glassware on top of the cabinet */
+.vials {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-around;
+    max-width: 980px;
+    height: 170px;
+    margin: 30px auto 26px;
+    padding: 0 80px;
+}
+
+/* Every vial is a button you can click */
+.vial {
+    position: relative;
+    display: block;
+    padding: 0;
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+/* The glass itself */
+.glass {
+    position: relative;
+    display: block;
+    overflow: hidden;
+    background: linear-gradient(90deg, rgba(255,255,255,0.35), rgba(255,255,255,0.06) 35%, rgba(255,255,255,0.04) 70%, rgba(255,255,255,0.28));
+    box-shadow: inset 0 0 0 1.5px rgba(255,255,255,0.55);
+}
+
+/* Liquid inside: each vial sets its own colour with --c */
+.liquid {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 55%;
+    background-color: var(--c);
+    opacity: 0.85;
+}
+
+/* Cork in the top */
+.cork {
+    position: absolute;
+    top: -8px;
+    left: 50%;
+    width: 14px;
+    height: 10px;
+    margin-left: -7px;
+    border-radius: 2px;
+    background: linear-gradient(90deg, #8a5a3a, #c08a5a, #8a5a3a);
+    transition: transform 0.4;
+}
+
+/* -------- Test Tubes ------ */
+.tube .glass {
+    width: 22px;
+    height: 96px;
+    border-radius: 0 0 11px 11px;
+}
+
+.tube .cork {
+    width: 18px;
+    margin-left: -9px;
+}
+
+/* Wooden rack that holds the tubes */
+.rack {
+    position: relative;
+    display: flex;
+    gap: 14px;
+    padding: 0 14px;
+}
+
+.rack-bar {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 44px;
+    height: 12px;
+    background: linear-gradient(#a0683f, #5a331c);
+    box-shadow: 0 3px 4px rgba(0,0,0,0.5);
+    pointer-events: none;
+}
+
+.rack::after {
+    content: "";
+    position: absolute;
+    left: -4px;
+    right: -4px;
+    bottom: 0;
+    height: 10px;
+    background: linear-gradient(#a0683f, #5a331c);
+}
+
+/* -------- Cone flask -------- */
+.flask .glass {
+    width: 90px;
+    height: 110px;
+    clip-path: polygon(40% 0, 60% 0, 60% 32%, 100% 100%, 0 100%, 40% 32%);
+}
+
+.flask .liquid {
+    height: 45%;
+}
+
+/* ------- Round-bottom flask on a brass stand ----- */
+  .stand {
+    position: relative;
+    width: 110px;
+    height: 150px;
+  }
+
+  .stand .vial {
+    position: absolute;
+    top: 6px;
+    left: 18px;
+  }
+
+  .round .neck {
+    display: block;
+    width: 18px;
+    height: 46px;
+    margin: 0 auto -4px;
+    background: linear-gradient(90deg, rgba(255,255,255,0.35), rgba(255,255,255,0.06) 40%, rgba(255,255,255,0.28));
+    box-shadow: inset 0 0 0 1.5px rgba(255,255,255,0.55);
+  }
+
+  .round .glass {
+    width: 74px;
+    height: 74px;
+    border-radius: 50%;
+  }
+
+  .round .cork {
+    width: 20px;
+    margin-left: -10px;
+  }
+
+  /* Brass ring that holds the flask */
+  .ring {
+    position: absolute;
+    top: 84px;
+    left: -6px;
+    right: -6px;
+    height: 6px;
+    border-radius: 3px;
+    background: linear-gradient(#f3dc9a, #8a6220);
+  }
+
+  /* Upright brass rod and wooden base */
+  .rod {
+    position: absolute;
+    top: 10px;
+    bottom: 6px;
+    right: 4px;
+    width: 5px;
+    background: linear-gradient(90deg, #8a6220, #f3dc9a, #8a6220);
+  }
+
+  .base {
+    position: absolute;
+    left: 10px;
+    right: 0;
+    bottom: 0;
+    height: 8px;
+    border-radius: 2px;
+    background: linear-gradient(#8a5a3a, #4a2a17);
+  }
+
+  /* ------ Tall cylinder ----- */
+  .tall .glass {
+    width: 30px;
+    height: 140px;
+    border-radius: 4px 4px 6px 6px;
+  }
+
+  .tall .cork {
+    width: 24px; 
+    margin-left: -12px;
+  }
+
+  /* ------- Bubbles (hidden until the vial reacts) ------ */
+  .bubble {
+    position: absolute;
+    bottom: 4px;
+    left: 30%;
+    width: 6px;
+    border-radius: 50%;
+    background-color: rgba(255,255,255,0.85);
+    opacity: 0;
+  }
+
+  .bubble-2 {
+    left: 55%;
+    width: 4px;
+    height: 4px;
+  }
+
+  .bubble-3 {
+    left: 42%;
+    width: 5px;
+    height: 5px;
+  }
+
+  /* ------ Smoke (hidden until the vial reacts) ------ */
+  .smoke {
+    position: absolute;
+    top: -10px;
+    left: 50%;
+    width: 30px;
+    height: 30px;
+    margin-left: -15px;
+    border-radius: 50%;
+    background: radial-gradient(circle, var(--c), transparent 70%);
+    filter: blur(3px);
+    opacity: 0;
+    pointer-events: none;
+  }
+
+/* ===================================== */
+/* ===== CLICKED: THE VIAL REACTS =====  */
+/* ===================================== */
+
+/* Coloured glow around the glass */
+.vial .react {
+    filter: drop-shadow(0 0 12px var(--c));
+}
+
+/* Liquid shifts colour back and forth */
+.vial.react .liquid {
+    animation: shift 2s infinite alternate;
+}
+
+/* Bubbles rise, one after another */
+.vial.react .bubble {
+    animation: rise 1.2s infinite ease-in;
+}
+
+.vial.react .bubble-2 {
+    animation-delay: 0.4s;
+}
+
+vial.react .bubble-3 {
+    animation-delay: 0.8s;
+}
+
+/* Cork pops up and tips over */
+.vial.react .cork {
+    transform: translate(14px, -22px)
+    rotate(40deg);
+}
+
+/* Smoke puffs drift up */
+.vial.react .smoke {
+    animation: puff 2.4s infinite ease-out;
+}
+
+.vial.react .smoke-2 {
+    animation-delay: 0.8s;
+}
+
+.vial.react .smoke-3 {
+    animation-delay: 1.6s;
+}
+
+/* ====== The animations ====== */
+@keyframes rise {
+    0% {
+        transform: translateY(0);
+        opacity: 0;
+    }
+    15% {
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-80px);
+        opacity: 0;
+    }
+}
+
+@keyframes shift {
+    from{
+        filter: brightness(1.2) hue-rotate(0deg);
+    }
+    to {
+        filter: brightness(1.5) hue-rotate(50deg);
+    }
+}
+
+@keyframes puff {
+    0% {
+        transform: translateY(0) scale(0.4);
+        opacity: 0;
+    }
+    20% {
+        opacity: 0.9;
+    }
+    100% {
+        transform: translate(10px, -90px)
+        scale(2.6);
+        opacity: 0;
+    }
+}
+
