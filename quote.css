@@ -1,18 +1,136 @@
-/*                      */
+/* ====== Request a Quote: The Builders Office ======= */
+
+/* Blueprint wall with a drafting grid */
 body {
-
-
+background:
+repeating-linear-gradient(0deg, rgba(255,255,255,0.06) 0 1px, transparent 1px 24px),
+repeating-linear-gradient(90deg, rgba(255,255,255,0.06) 0 1px, transparent 1px 24px),
+radial-gradient(ellipse at 50% 30%, #2f5f9a, #1d3f6e 70%);
 }
 
-/*                      */
-header {
-
-
+intro {
+    color: #dfe9f5;
 }
 
-/*                      */
-main {
-
-
+/* The desk holds the clipboard and the tools */
+.desk { 
+    position: relative;
+    max-width: 760px;
+    margin: 40px auto 80px;
 }
 
+/*  Wooden Clipboard  */
+.clipboard {
+    position: relative;
+    padding: 60px 34px 34px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #a0683f, #7a4a2b 40%, #8a5a3a 70%, #6b3f24);
+    box-shadow:   
+    inset 0 0 0 3px #5a331c
+    0 20px 36px rgba(0,0,0,0.55);
+}
+
+/* Brass clip at the top */
+.clip {
+position: absolute;
+top: -22px;
+left: 50%;
+width: 180px;
+height: 56px;
+margin-left: -90px;
+border-radius: 10px 10px 6px 6px;
+background: linear-gradient(#f3dc9a, #b8862e 55%, #8a6220);
+box-shadow:  
+0 6px 10px rgba(0,0,0,0.4),
+inset 0 -6px 0 rgba(0,0,0,0.15);
+}
+
+/* The hole in the clip */
+.clip::before {
+content: "";
+position: absolute;
+top: 10px;
+left: 50%;
+width: 40px;
+height: 14px;
+margin-left: -20px;
+border-radius: 7px;
+background: #5a3a12;
+}
+
+/* The parchment work order */
+.paper {
+    padding: 30px 36px 34px;
+    color: #2b2218;
+    background: linear-gradient(#f6efdc, #ece0c2);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.35);
+}
+
+/* Work Order No.001 */
+.paper-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding-bottom: 8px;
+    margin-bottom: 22px;
+    border-bottom: 2px solid #2b2218;
+}
+
+.paper-head h2 {
+    margin: 0;
+    font-size: 24px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.paper-head span {
+    font-size: 13px;
+    font-style: italic;
+    color: #7a5a3a;
+}
+
+/* --------- Tools lying on the desk ------ */
+
+/* Pencil: the body */
+.pencil {
+    position: absolute;
+    top: 260px;
+    right: -60px;
+    width: 14px;
+    height: 190px;
+    border-radius: 2px;
+    transform: rotate(18deg);
+    background: linear-gradient(90deg, #d9a520, #f3c84a 50%, #c08a10);
+}
+
+/* Pencil: the sharpened tip */
+.pencil::before {
+    content: "";
+    position: absolute;
+    bottom: -22px;
+    left: 0;
+    border-left: 7px solid transparent;
+    border-right: 7px solid transparent;
+    border-top: 22px solid #e8c89a;
+}
+
+/* Pencil: the eraser */
+.pencil::after {
+    content: "";
+    position: absolute;
+    top: -16px;
+    left: 0;
+    width: 14px;
+    height: 16px;
+    background: linear-gradient(135deg, #f0c020, #c89a10);
+    box-shadow: 0 8px 14px rgba(0,0,0,0.45);
+}
+
+/* Tape Measure: the round dial */
+.tape::before {
+    content: "";
+    position: absolute;
+    inset: 20px;
+    border-radius: 50%;
+    background: radial-gradient(circle, #2b2218 0 6px, #555 7px 20px, #333 21px);
+}
