@@ -126,6 +126,17 @@ background: #5a3a12;
     box-shadow: 0 8px 14px rgba(0,0,0,0.45);
 }
 
+/* Tape measure: the case */
+.tape {
+    position: absolute;
+    top: 300px;
+    left: -90px;
+    width: 84px;
+    height: 84px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #f0c020, #c89a10);
+}
+
 /* Tape Measure: the round dial */
 .tape::before {
     content: "";
@@ -134,3 +145,4 @@ background: #5a3a12;
     border-radius: 50%;
     background: radial-gradient(circle, #2b2218 0 6px, #555 7px 20px, #333 21px);
 }
+
