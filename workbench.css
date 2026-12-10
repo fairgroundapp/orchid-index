@@ -213,3 +213,138 @@ body {
 .site-footer {
     border-top-color: #2a170e;
 }
+
+/* Part 2: sketches pinned to the board */
+
+/* One sheet of old paper */
+.sheet {
+    position: relative;
+    width: 250px;
+    padding: 16px 18px 14px;
+    box-sizing: border-box;
+    color: #3b2a14;
+    background:  
+    radial-gradient(ellipse at 80% 90%, rgba(150,100,50,0.25), transparent 50%),
+    linear-gradient(#efe33c6, #e1d0aa);
+    box-shadow: 2px 6px 10px rgba(0,0,0,0.45);
+}
+
+/* Pinned slightly crooked, in a repeating pattern */
+.sheet:nth-child(3n + 1) {
+    transform: rotate(-2deg);
+}
+
+.sheet:nth-child(3n + 2) {
+    transform: rotate(2.2deg);
+}
+
+/* Brass Thumbtack */
+.tack {
+    position: absolute;
+    top: -6px;
+    left: 50%;
+    width: 14px;
+    height: 14px;
+    margin-left: -7px;
+    border-radius: 50%:
+    background: radial-gradient(circle at 35% 35%, #f6dd94, #8a6220);
+    box-shadow: 1px 3px 3px rgba(0,0,0,0.5);
+}
+
+/* Strip of masking tape on the corner */
+.sheet-tape {
+    position: absolute;
+    top: -10px;
+    right: -14px;
+    width: 60px;
+    height: 20px;
+    background: rgba(240,230,200,0.7);
+    transform: rotate(35deg);
+}
+
+/* The pencil drawing area */
+.sketch {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    height: 130px;
+    margin-bottom: 10px;
+    border: 1px solid rgba(59,42,20,0.5);
+}
+
+/* A hand-drawn phone */
+.sketch-phone {
+    position: relative;
+    width: 44px;
+    height: 84px;
+    border: 1.5px solid #5a4020;
+    border-radius: 8px;
+}
+
+/* The picture box on the phone screen */
+.sketch-phone::before {
+    content: "";
+    position: absolute;
+    top: 10px;
+    left: 6px;
+    right: 6px;
+    height: 20px;
+    border: 1px solid #5a4020;
+}
+
+/* Lines of "text" under it */
+.sketch-phone::after {
+    content: "";
+    position: absolute;
+    top: 38px;
+    left: 6px;
+    right: 6px;
+    height: 32px;
+    background: repeating-linear-gradient(0deg, #5a4020 0 1px, transparent 1px 7px);
+}
+
+/* Scribbled note beside the drawing */
+.sketch-note {
+    max-width: 70px;
+    font-size: 11px;
+    font-style: italic;
+    color: #6b4a2a;
+}
+
+.sheet h3 {
+    margin: 0;
+    font-size: 19px;
+}
+
+.sheet p {
+    margin: 2px 0 10px;
+    font-size: 13px;
+    font-style: italic;
+}
+
+/* Progress Boxes */
+.steps {
+    display: flex;
+    gap: 4px;
+}
+
+.steps span {
+    flex: 1;
+    height: 8px;
+    border: 1px solid #5a4020;
+}
+
+/* Filled in boxes, in red ink */
+.steps .done {
+    background: #8b1e2b;
+}
+
+.step-label {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 5px;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
