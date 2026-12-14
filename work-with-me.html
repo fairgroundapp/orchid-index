@@ -21,7 +21,23 @@
             </div>
             <p class="intro">Pick a calling card, then write me a letter.</p>
 
-            <!-- The calling cards go here in Part 2 -->
+            <div class="tray">
+                <label class="calling-card">
+                    <input type="radio" name="topic" value="Collaborate" form="work-letter" checked>
+                    <b>Collaborate</b>
+                    <small>Tiktok &amp; brands</small>
+                </label>
+                <label class="calling-card">
+                    <input type="radio" name="topic" value="Build an App" form="work-letter">
+                    <b>Build an App</b>
+                    <small>Your idea, built</small>
+                </label>
+                <label class="calling-card">
+                    <input type="radio" name="topic" value="Say Hello" form="work-letter">
+                    <b>Say Hello</b>
+                    <small>Anything Else</small>
+                </label>
+            </div>
         </main>
 
         <div class="desk">
@@ -30,8 +46,22 @@
 
                 <h2>Dear Orchid Index,</h2>
 
-                <!--The letter fields go here in Part 2-->
+                <div class="row">
+                    <div class="field">
+                        <label for="from">From</label>
+                        <input type="text" id="from" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="field">
+                        <label for="reply">Email</label>
+                        <input type="email" id="reply" name="Email" placeholder="you@email.com" required>
+                    </div>
+                    </div>
 
+                    <div class="field">
+                        <label for="message">Your letter</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Tell me about your idea..." required></textarea>
+                    </div>
+                </div>
                 <span class="sign">Sincerely,</span>
                 <button type="submit" class="seal">
                     <b>0</b>

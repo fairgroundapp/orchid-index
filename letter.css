@@ -115,3 +115,122 @@ body {
 }
 
 }
+
+/* ===== Part 2: calling cards and letter fields ==== */
+
+/* Row of calling cards on the wall */
+.tray {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 26px;
+    margin: 30px auto 40px;
+}
+
+.calling-card {
+    width: 180px;
+    padding: 18px 14px;
+    text-align: center;
+    cursor: pointer;
+    color: #2b2218;
+    background: linear-gradient(#fbf6ea, #efe4cc);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.45);
+    outline: 1px solid #c9a24d;
+    outline-offset: -7px;
+    transition: transform 0.2s;
+}
+
+/* Tilted like cards tossed on a tray */
+.calling-card:nth-chilld(odd) {
+    transform: rotate(-2deg);
+}
+
+/* Hide the radio dot, the whole card is the button */
+.calling-card input {
+    position: absolute;
+    opacity: 0;
+}
+
+.calling-card b {
+    display: block;
+    font-family: "Snell Roundhand", "Segoe Script", cursive;
+    font-style: italic;
+    font-weight: normal;
+    font-size: 22px;
+}
+
+.calling-card small {
+    display: block;
+    margin-top: 4px;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #6b5a44;
+}
+
+/* The picked card lifts up with a red border */
+.calling-card:has(input:checked) {
+    transform: translateY(-12px);
+    outline: 2px solid #8b1e2b;
+}
+
+/* ------- Letter Fields ------ */
+.row {
+    display: flex;
+    gap: 18px;
+}
+
+.field {
+    flex: 1;
+    margin-bottom: 18px;
+}
+
+.field label {
+    display: block;
+    margin-bottom: 4px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #6b4a2a;
+}
+
+/* Writing Lines */
+.field input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 4px 0;
+    font-family: Georgia, serif;
+    font-size: 15px;
+    color: #2b2218;
+    border: none;
+    border-bottom: 1.5px solid #6b5a44;
+    background: transparent;
+}
+
+/* Ruled letter paper */
+
+.field textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 3px 4px 0;
+    font-family: Georgia, serif;
+    font-size: 15px;
+    line-height: 34px;
+    color: #2b2218;
+    resize: vertical;
+    border: none;
+    background: repeating-linear-gradient(transparent 0 33px, rgba(107,90,68,0.45) 33px 34px);
+}
+
+.field input::placeholder,
+.field textarea::placeholder {
+    font-style: italic;
+    color: #9a8a70;
+}
+
+.field input:focus, 
+.field textarea:focus {
+    outline: none;
+    border-color: #c9a24d;
+    background-color: rgba(255,255,255,0.4);
+}
