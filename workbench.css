@@ -197,16 +197,42 @@ body {
     transform: rotate(-20deg);
 }
 
-/* Loose sheet of paper on the bench */
-.bench-paper {
+/* Handwritten to-do note on the bench */
+.bench-note {
     position: absolute;
-    top: 14px;
-    left: 40%;
-    width: 180px;
-    height: 60px;
-    background: #efe3c6;
-    box-shadow: 0 2px 4px rgba(0,0,0,0.4);
+    top: 16px;
+    left: 42%;
+    width: 200px;
+    padding: 10px 14px 12px;
+    box-sizing: border-box;
+    font-family: "Snell Rounhand", "Segoe Script", cursive;
+    font-style: italic;
+    font-size: 14px;
+    line-height: 22px;
+    color: #3b2a8a;
+    background: repeating-linear-gradient(transparent 0 21px, rgba(80, 100, 160, 0.35) 21px 22px) 0 32px / 100% 100% no-repeat, #efe3c6;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.45);
     transform: rotate(-4deg);
+}
+
+/* "To do" heading in red ink */
+.bench-note b {
+    display: block;
+    margin-bottom: 2px;
+    font-size: 16px;
+    color: #8b1e2b;
+    border-bottom: 1px solid rgba(139,30,43,0.5);
+}
+
+/* Each item on its own line */
+.bench-note span {
+    display: block;
+}
+
+/* Finished items */
+.bench-note .crossed {
+    text-decoration: line-through;
+    color: #7a6a9a;
 }
 
 /* Dark floor edge */
