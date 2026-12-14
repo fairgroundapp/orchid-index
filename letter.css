@@ -1,0 +1,117 @@
+/* ===== Work With Me: the writing desk ==== */
+
+/* Green striped wallpaper */
+body {
+    background: repeating-linear-gradient(90deg, rgba(255,255,255,0.035) 0 2px, transparent 2px 40px),
+    radial-gradient(ellipse at 50% 30%, #2f4a3a, #1c2e24 75%);
+
+    .intro {
+        color: #dfe8dc;
+    }
+
+/* Wooden writing desk across the room */
+.desk {
+    padding: 50px 20px 70px;
+    border-top: 12px solid #8a5a3a;
+    background: linear-gradient(#6b3f24, #4a2a16);
+    box-shadow: 0 -6px 18px rgba(0,0,0,0.5);
+}    
+
+/* The letter paper */
+.letter {
+    position: relative;
+    max-width: 620px;
+    min-height: 220px;
+    margin: 0 auto;
+    padding: 40px 50px;
+    color: #2b2218;
+    background: radial-gradient(ellipse at 90% 95%, rgba(150,100,50,0.22), transparent 45%),
+    linear-gradient(#f6efdc, #eadcb9);
+    box-shadow: 0 10px 24px rgba(0,0,0,0.55);
+    transform: rotate(-1deg);
+}
+
+/* "Dear Orchid Index," in script */
+.letter h2 {
+    margin: 0 0 20px;
+    font-family: "Snell Roundhand", "Segoe Script", cursive;
+    font-style: italic;
+    font-weight: normal;
+    font-size: 30px;
+    color: #3b2a14;
+}
+
+.sign {
+    display: block;
+    margin-top: 10px;
+    font-family: "Snell Roundhand", "Segoe Script", cursive;
+    font-style: italic;
+    font-size: 22px;
+}
+
+/* Red wax seal: the send button */
+.seal {
+    position: absolute;
+    right: 40px;
+    bottom: 28px;
+    width: 96px;
+    height: 96px;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    font-family: Georgia, serif;
+    font-size: 11px;
+    line-height: 1.3px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #f2d6b0;
+    background: radial-gradient(circle at 38% 35%, #c4473f, #8b1e2b 60%, #5e1018);
+    box-shadow:  
+    inset 0 0 0 6px
+    rgba(0,0,0,0.15), 0 4px 8px 
+    rgba(0,0,0,0.45);
+    transition: transform 0.2s;
+}
+
+/* Pressing the seal */
+.seal:hover {
+    transform: scale(1.06)
+    rotate(-6deg);
+}
+
+/* The big "0" stamped in the wax */
+.seal b {
+    display: block;
+    font-family: "Snell Roundhand", "Segoe Script", cursive;
+    font-size: 26px;
+    letter-spacing: 0;
+}
+
+/* Envelope lying on the desk */
+.envelope {
+    position: absolute;
+    top: 90px;
+    left: -160px;
+    width: 150px;
+    height: 96px;
+    background: #e6d6b0;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.5);
+    transform: rotate(-12deg);
+}
+
+/* The folded flap lines (an X) */
+.envelope::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom right, transparent 49%, rgba(107,90,68,0.35) 50%, transparent 51%),
+    linear-gradient(to bottom left, transparent 49%, rgba(107,90,68,0.35) 50%, transparent 51%);
+}
+
+/* Dark floor edge */
+.site-footer {
+    border-top-color:
+    #2a170e;
+}
+
+}
