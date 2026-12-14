@@ -4,6 +4,7 @@
 body {
     background: repeating-linear-gradient(90deg, rgba(255,255,255,0.035) 0 2px, transparent 2px 40px),
     radial-gradient(ellipse at 50% 30%, #2f4a3a, #1c2e24 75%);
+}
 
     .intro {
         color: #dfe8dc;
@@ -114,7 +115,6 @@ body {
     #2a170e;
 }
 
-}
 
 /* ===== Part 2: calling cards and letter fields ==== */
 
@@ -141,7 +141,7 @@ body {
 }
 
 /* Tilted like cards tossed on a tray */
-.calling-card:nth-chilld(odd) {
+.calling-card:nth-child(odd) {
     transform: rotate(-2deg);
 }
 
