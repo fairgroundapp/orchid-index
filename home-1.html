@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta charset="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Home #1 | The Orchid Index</title>
+        <link rel="stylesheet" href="house.css">
+    </head>
+    <body>
+        <header class="site-top">
+            <a class="site-name" href="index.html">The Orchid Index</a>
+            <a class="back" href="builds.html">Back to Current Builds</a>
+        </header>
+
+        <div class="picture-rail"></div>
+        <main>
+            <div class="title-plaque">
+                <h1>House #1</h1>
+            </div>
+
+            <!----Big painting with an arrow on each side -->
+
+            <div class="exhibit">
+                <button class="arrow" id="prev" aria-label="Previous photo">'</button>
+                <div class="frame big">
+                    <div class="mat">
+                        <div class="painting" id="big-photo">Front</div>
+                    </div>
+                    <span class="tag tag-done">Completed</span>
+                </div>
+                <button class="arrow" id="next" aria-label="Next Photo">'</button>
+            </div>
+            <p class="counter" id="counter">Photo 1 of 6</p>
+
+            <!--- Small framed photos to pick from -->
+            <div class="thumbs">
+                <button class="thumb active" data-caption="Front">
+                    <span>Front</span></button>
+                    <button class="thumb" data-caption="Kitchen">
+                        <span>Kitchen</span>
+                    </button>
+
+                <button class="thumb" data-caption="Living Room">
+                    <span>Living Room</span>
+                </button>
+
+                <button class="thumb" data-caption="Bedroom">
+                    <span>Bedroom</span>
+                </button>
+
+                <button class="thumb" data-caption="Bathroom">
+                    <span>Bathroom</span>
+                </button>
+
+                <button class="thumb" data-caption="Backyard">
+                    <span>Backyard</span>
+                </button>
+            </div>
+
+            <!---- Brass plaque with the details -->
+            <div class="details">
+                <p class="headline">Completed 2022</p>
+                <p class="facts">4 bed · 4 bath · 2,394 sq ft </p>
+                <p></p>
+                <a class="btn" href="quote.html">Request a Quote</a>
+                <a class="btn" href="work-with-me.html">Work With Me</a>
+            </div>
+        </main>
+
+        <div class="wainscot">
+            <div class="panel"></div>
+            <div class="panel"></div>
+            <div class="panel"></div>
+            <div class="panel"></div>
+            <div class="panel"></div>
+            <div class="panel"></div>
+        </div>
+
+        <footer class="site-footer">
+            &copy; 2026 The Orchid Index
+        </footer>
+    </body>
+</html>
