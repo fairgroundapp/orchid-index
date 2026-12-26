@@ -87,10 +87,10 @@
         let current = 0;
 
         function showPhoto(number) {
-            current = (number + thumbs.lenght) % thumbs.length;
+            current = (number + thumbs.length) % thumbs.length;
 
             bigPhoto.textContent = thumbs[current].dataset.caption;
-            counter.textContent = "Photo" + (current + 1) + " of " + thumbs.length;
+            counter.textContent = "Photo " + (current + 1) + " of " + thumbs.length;
 
             thumbs.forEach(function (thumb) {
                 thumb.classList.remove("active");
@@ -105,7 +105,7 @@
         });
 
         document.getElementById("prev").addEventListener("click", function () {
-            showPhoto(current - 1);
+            showPhoto(current + 1);
         });
     </script>
     </body>
