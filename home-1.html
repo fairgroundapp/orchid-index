@@ -2,7 +2,7 @@
 <html lang="en">
     <head>
         <meta charset="UTF-8">
-        <meta charset="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Home #1 | The Orchid Index</title>
         <link rel="stylesheet" href="gallery.css">
         <link rel="stylesheet" href="house.css">
@@ -80,5 +80,33 @@
         <footer class="site-footer">
             &copy; 2026 The Orchid Index
         </footer>
+    <script>
+        const thumbs = document.querySelectorAll(".thumb");
+        const bigPhoto = document.getElementById("big-photo");
+        const counter = document.getElementById("counter");
+        let current = 0;
+
+        function showPhoto(number) {
+            current = (number + thumbs.lenght) % thumbs.length;
+
+            bigPhoto.textContent = thumbs[current].dataset.caption;
+            counter.textContent = "Photo" + (current + 1) + " of " + thumbs.length;
+
+            thumbs.forEach(function (thumb) {
+                thumb.classList.remove("active");
+            });
+            thumbs[current].classList.add("active");
+        }
+
+        thumbs.forEach(function (thumb, number) {
+            thumb.addEventListener("click", function () {
+                showPhoto(number);
+            });
+        });
+
+        document.getElementById("prev").addEventListener("click", function () {
+            showPhoto(current - 1);
+        });
+    </script>
     </body>
 </html>
