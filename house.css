@@ -1,3 +1,169 @@
 /* ===== House photo pages ===== */
 
 /* The big painting with arrows on each side */
+.exhibit {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 28px;
+    margin: 20px auto 0;
+}
+
+.big {
+    padding: 30px;
+}
+
+.big .painting {
+    width: 640px;
+    height: 420px;
+    font-size: 16px;
+}
+
+/* Brass round arrow buttons */
+.arrow {
+    flex-shrink: 0;
+    width: 46px;
+    height: none;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 22px;
+    color: #3b2a14;
+    background: radial-gradient(circle at 35% 30%, #f6dd94, #b8862e 60%, #8a6220);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.45);
+    transition: transform 0.2s;
+}
+
+.arrow:hover {
+    transform: scale(1.1);
+}
+
+/* "Photo 1 of 6" */
+.counter {
+    margin-top: 14px;
+    text-align: center;
+    font-style: italic;
+}
+
+/* Tag colour for finished homes */
+.tag-done {
+    background: #4a2c4f;
+}
+
+/* -------- Row of small framed photos --------- */
+.thumbs {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+    max-width: 900px;
+    margin: 38px auto 0;
+}
+
+.thumb {
+    padding: 6px;
+    border: none;
+    cursor: pointer;
+    background: linear-gradient(135deg,#7a4a2b, #3a2216 40%, #5a331c 70%, #2a170e);
+    box-shadow:
+    inset 0 0 0 2px #1f120b,
+    inset 0 0 0 4px #8a5a3a,
+    0 6px 10px rgba(0,0,0,0.45);
+    transition: transform 0.2s;
+}
+
+/* The little picture inside each frame */
+.thumb span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 110px;
+    height: 74px;
+    font-family: Georgia, serif;
+    font-size: 10px;
+    font-style: italic;
+    color: #f3ead6;
+    background: linear-gradient(#c9c3b4, #7d8a8c);
+    box-shadow: 0 0 0 3px #f3ead6;
+}
+
+.thumb:hover {
+    transform: translateY(-4px);
+}
+
+/* -------- Brass details plaque -------- */
+.details {
+    max-width: 700px;
+    margin: 50px auto 70px;
+    padding: 24px 34px;
+    text-align: center;
+    color: #3b2a14;
+    border-radius: 4px;
+    background: linear-gradient(135deg, #f0d080, #b8862e 50%, #e2bf68);
+    box-shadow:  
+    inset 0 0 0 2px #8a6220,
+    inset 0 0 0 5px #f6dd94,
+    0 8px 16px rgba(0,0,0,0.45);
+}
+
+.details p {
+    margin: 0 0 16px;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+/* "Completed 2022" or a price */
+.details .headline {
+    margin: 0;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.details .facts {
+    margin: 4px 0 12px;
+    letter-spacing: 1px;
+}
+
+.details .btn {
+    display: inline-block;
+    margin: 6px;
+    padding: 9px 18px;
+    font-size: 13px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #f3ead6;
+    text-decoration: none;
+    background: #3a2216;
+    box-shadow: inset 0 0 0 1px #c9a24d;
+}
+
+/* -------- Phones --------- */
+@media (max-width: 700px) {
+    .exhibit {
+        gap: 10px;
+    }
+
+    .big {
+        padding: 12px;
+    }
+
+    .big .painting {
+        width: 60vw;
+        height: 44vw;
+    }
+
+    .arrow {
+        width: 36px;
+        height: 36px;
+        font-size: 18px;
+    }
+
+    .thumb span {
+        width: 80px;
+        height: 54px;
+    }
+
+    .details {
+        padding: 20px;
+    }
+}
